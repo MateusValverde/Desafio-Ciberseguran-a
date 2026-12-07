@@ -92,6 +92,19 @@ Também utilizei a ferramenta Network do Firefox para observar a comunicação e
 
 **O que aprendi:** aplicações web precisam de mecanismos para limitar tentativas de login e proteger as informações de autenticação.
 
+### Verificação de proteção contra tentativas repetidas
+
+Realizei três tentativas manuais de login utilizando senhas incorretas diferentes.
+
+Durante os testes, observei que a aplicação permitiu todas as tentativas, sem apresentar bloqueio ou tempo de espera.
+
+**Resultado:** No nível de segurança Low, não identifiquei mecanismos efetivos para limitar tentativas de autenticação.
+
+**Possíveis soluções:**
+- Limitar a quantidade de tentativas de login.
+- Aplicar bloqueios temporários.
+- Implementar autenticação multifator (MFA).
+- Monitorar tentativas suspeitas.
 
 
 ## Próximas etapas
