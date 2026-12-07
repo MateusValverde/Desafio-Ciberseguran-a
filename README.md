@@ -60,7 +60,7 @@ Para verificar o serviço FTP, utilizei:
 nmap -p 21 -sV 192.168.56.101
 
 
-### Depois disso
+
 
 ## Teste de força bruta com Medusa (FTP)
 
