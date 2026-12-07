@@ -43,13 +43,30 @@ Depois de configurar o ambiente, comecei a identificar os serviços disponíveis
 
 Comando utilizado:
 
-```bash
+bash
 nmap -sV 192.168.56.101
-```
+
 
 O comando serve para verificar as portas abertas e tentar identificar as versões dos serviços encontrados.
 
-**Resultado:** Ainda vou adicionar aqui as portas e os serviços que apareceram durante a varredura.
+**Resultado:** Durante a análise, identifiquei que a porta 21 estava aberta no Metasploitable 2. Essa porta é utilizada pelo serviço FTP, responsável pela transferência de arquivos entre computadores.
+
+### Teste específico da porta FTP
+
+Para verificar o serviço FTP, utilizei:
+
+bash
+
+nmap -p 21 -sV 192.168.56.101
+
+
+### Depois disso
+
+Clique em **Commit changes** para salvar.
+
+Uma observação: ainda não sabemos qual versão do FTP está instalada, então não vamos colocar essa informação até conferirmos o resultado completo.
+
+**Depois me avise quando atualizar.** Vamos continuar estudando o Medusa.
 
 ## Próximas etapas
 
