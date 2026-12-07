@@ -62,11 +62,23 @@ nmap -p 21 -sV 192.168.56.101
 
 ### Depois disso
 
-Clique em **Commit changes** para salvar.
+## Teste de força bruta com Medusa (FTP)
 
-Uma observação: ainda não sabemos qual versão do FTP está instalada, então não vamos colocar essa informação até conferirmos o resultado completo.
+Depois de identificar que a porta 21 estava aberta, utilizei o Medusa para testar senhas no serviço FTP do Metasploitable 2.
 
-**Depois me avise quando atualizar.** Vamos continuar estudando o Medusa.
+Comando utilizado:
+
+```bash
+medusa -h 192.168.56.101 -u msfadmin -P pass.txt -M ftp
+```
+
+O Medusa encontrou uma combinação válida de usuário e senha.
+
+Para confirmar o resultado, realizei uma conexão FTP utilizando a credencial encontrada. O acesso foi aceito e retornou a mensagem `230 Login successful`.
+
+**Resultado:** O teste demonstrou como senhas fracas podem facilitar o acesso não autorizado a serviços FTP.
+
+
 
 ## Próximas etapas
 
