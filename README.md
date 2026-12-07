@@ -118,6 +118,17 @@ Durante os testes, observei que a aplicação permitiu todas as tentativas, sem 
 
 ## Conclusão
 
+
+Com esse projeto, consegui colocar em prática alguns dos conhecimentos que adquiri sobre segurança da informação.
+
+Durante os testes, utilizei o Nmap para identificar portas e serviços, o Medusa para testar autenticações FTP e o DVWA para estudar vulnerabilidades em aplicações web.
+
+Também analisei o serviço SMB e consegui identificar um compartilhamento que permitia acesso anônimo.
+
+Com isso, entendi melhor os riscos relacionados a senhas fracas, tentativas repetidas de login e permissões inadequadas de acesso.
+
+Além de aprender a utilizar essas ferramentas, consegui compreender a importância de configurar corretamente os serviços para evitar acessos não autorizados.
+
 Com esse projeto, quero colocar em prática o que aprendi nas aulas e entender melhor como funcionam os ataques relacionados a senhas.
 
 Também quero aprender como identificar essas falhas e o que pode ser feito para evitar que pessoas não autorizadas consigam acessar sistemas.
