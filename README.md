@@ -1,1 +1,67 @@
-# Desafio-Ciberseguran-a
+# Auditoria de Senhas com Medusa e Kali Linux
+
+## Sobre o projeto
+
+Neste projeto vou mostrar um pouco do que aprendi sobre segurança da informação, utilizando o Kali Linux e a ferramenta Medusa para estudar como funcionam os ataques de força bruta.
+
+Para fazer os testes, estou utilizando máquinas virtuais no VirtualBox, com o Kali Linux e o Metasploitable 2. Também vamos trabalhar com o DVWA para entender melhor as falhas de segurança em aplicações web.
+
+## O que quero aprender com esse projeto
+
+- Entender como funcionam os ataques de força bruta.
+- Aprender a utilizar o Medusa.
+- Identificar portas e serviços utilizando o Nmap.
+- Fazer testes de autenticação em ambientes vulneráveis.
+- Entender os riscos de senhas fracas.
+- Conhecer formas de evitar esse tipo de ataque.
+
+## Ferramentas utilizadas
+
+| Ferramenta | Para que serve |
+|---|---|
+| Kali Linux | Sistema que estou utilizando para os testes. |
+| Metasploitable 2 | Máquina vulnerável utilizada no laboratório. |
+| VirtualBox | Programa utilizado para rodar as máquinas virtuais. |
+| Nmap | Ferramenta para identificar portas e serviços. |
+| Medusa | Ferramenta utilizada para testar autenticações. |
+| DVWA | Aplicação web utilizada para estudar vulnerabilidades. |
+
+## Configuração do ambiente
+
+Primeiro, configurei duas máquinas virtuais no VirtualBox:
+
+- Kali Linux: utilizado para realizar os testes.
+- Metasploitable 2: utilizado como máquina de teste.
+
+As duas máquinas foram configuradas na mesma rede virtual para permitir a comunicação entre elas.
+
+Para verificar se estavam se comunicando, utilizei o comando `ping`, que apresentou respostas com sucesso.
+
+## Reconhecimento com Nmap
+
+Depois de configurar o ambiente, comecei a identificar os serviços disponíveis no Metasploitable 2 utilizando o Nmap.
+
+Comando utilizado:
+
+```bash
+nmap -sV 192.168.56.101
+```
+
+O comando serve para verificar as portas abertas e tentar identificar as versões dos serviços encontrados.
+
+**Resultado:** Ainda vou adicionar aqui as portas e os serviços que apareceram durante a varredura.
+
+## Próximas etapas
+
+- [ ] Analisar o resultado do Nmap.
+- [ ] Fazer testes com FTP utilizando o Medusa.
+- [ ] Estudar os testes de autenticação no DVWA.
+- [ ] Estudar password spraying em SMB.
+- [ ] Adicionar prints dos procedimentos.
+- [ ] Apresentar formas de proteção contra esses ataques.
+
+## Conclusão
+
+Com esse projeto, quero colocar em prática o que aprendi nas aulas e entender melhor como funcionam os ataques relacionados a senhas.
+
+Também quero aprender como identificar essas falhas e o que pode ser feito para evitar que pessoas não autorizadas consigam acessar sistemas.
