@@ -43,7 +43,7 @@ Depois de configurar o ambiente, comecei a identificar os serviços disponíveis
 
 Comando utilizado:
 
-bash
+
 nmap -sV 192.168.56.101
 
 
@@ -55,7 +55,7 @@ O comando serve para verificar as portas abertas e tentar identificar as versõe
 
 Para verificar o serviço FTP, utilizei:
 
-bash
+
 
 nmap -p 21 -sV 192.168.56.101
 
