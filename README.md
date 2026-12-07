@@ -139,6 +139,3 @@ Com isso, entendi melhor os riscos relacionados a senhas fracas, tentativas repe
 
 Além de aprender a utilizar essas ferramentas, consegui compreender a importância de configurar corretamente os serviços para evitar acessos não autorizados.
 
-Com esse projeto, quero colocar em prática o que aprendi nas aulas e entender melhor como funcionam os ataques relacionados a senhas.
-
-Também quero aprender como identificar essas falhas e o que pode ser feito para evitar que pessoas não autorizadas consigam acessar sistemas.
