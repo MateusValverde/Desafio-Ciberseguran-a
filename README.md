@@ -106,15 +106,25 @@ Durante os testes, observei que a aplicação permitiu todas as tentativas, sem 
 - Implementar autenticação multifator (MFA).
 - Monitorar tentativas suspeitas.
 
+## Teste de compartilhamento SMB
 
-## Próximas etapas
+Para analisar o serviço SMB, utilizei o Nmap para verificar as portas 139 e 445 do Metasploitable 2. Ambas estavam abertas.
 
-- [ ] Analisar o resultado do Nmap.
-- [ ] Fazer testes com FTP utilizando o Medusa.
-- [ ] Estudar os testes de autenticação no DVWA.
-- [ ] Estudar password spraying em SMB.
-- [ ] Adicionar prints dos procedimentos.
-- [ ] Apresentar formas de proteção contra esses ataques.
+Em seguida, utilizei o smbclient para listar os compartilhamentos disponíveis:
+
+```bash
+smbclient -L //192.168.56.101 -N
+```
+
+Durante a análise, identifiquei o compartilhamento `tmp` e realizei um teste de acesso sem informar usuário ou senha.
+
+O resultado foi:
+
+`Anonymous login successful`
+
+Depois, utilizei o comando `ls` para visualizar os diretórios disponíveis no compartilhamento.
+
+**Resultado:** Consegui acessar o compartilhamento sem autenticação, demonstrando um risco de segurança relacionado às permissões de acesso SMB.
 
 ## Conclusão
 
