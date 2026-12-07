@@ -78,6 +78,20 @@ Para confirmar o resultado, realizei uma conexão FTP utilizando a credencial en
 
 **Resultado:** O teste demonstrou como senhas fracas podem facilitar o acesso não autorizado a serviços FTP.
 
+## Testes de autenticação no DVWA
+
+Depois dos testes com FTP, comecei a estudar a autenticação em aplicações web utilizando o DVWA.
+
+Configurei o nível de segurança como Low e acessei a opção Brute Force.
+
+Primeiro, realizei uma tentativa manual com uma senha incorreta. A aplicação retornou a mensagem:
+
+`username and/or password incorrect`
+
+Também utilizei a ferramenta Network do Firefox para observar a comunicação entre o navegador e o servidor. Durante a análise, identifiquei o uso do método GET.
+
+**O que aprendi:** aplicações web precisam de mecanismos para limitar tentativas de login e proteger as informações de autenticação.
+
 
 
 ## Próximas etapas
